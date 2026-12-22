@@ -1,0 +1,1 @@
+相比於第 6 週用 Python 類別來實作 Lambda Calculus，改用 Lean 4 的 inductive 型別與 match 模式比對表達語法樹更加精簡且安全。更特別的是，在 Lean 裡除了能用 #eval 執行並印出化簡過程之外，還可以直接寫 theorem 讓編譯器核心驗證歸約行為（例如 step (.app I (.var a)) = some (.var a)），真正體會到「程式設計」與「形式證明」在同一套語言裡結合的優勢。
